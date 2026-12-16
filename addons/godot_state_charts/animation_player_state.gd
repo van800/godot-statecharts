@@ -5,8 +5,8 @@ extends AtomicState
 
 ## Animation player that this state will use.
 @export_node_path("AnimationPlayer") var animation_player: NodePath:
-	set(value):
-		animation_player = value
+	set(v):
+		animation_player = v
 		update_configuration_warnings()
 
 ## The name of the animation that should be played when this state is entered.
