@@ -42,5 +42,5 @@ func _to_string() -> String:
 		locked_down,
 		JSON.stringify(queued_transitions, "\t"),
 		transitions_processing_active,
-		state.debug_string() if state != null else "null"
+		str(state) if state != null else "null"
 	]
